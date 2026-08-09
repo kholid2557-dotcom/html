@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Kasir Pabrik Sandwich</title>
+  <style>
+    body { font-family: sans-serif; padding: 20px; }
+    .kartu-menu { border: 1px solid #ccc; padding: 10px; margin-bottom: 15px; width: 220px;}
+    #struk-pesanan { background-color: #f9f9f9; padding: 10px; min-height: 50px; }
+    button { cursor: pointer; padding: 5px 10px; background: #4CAF50; color: white; border: none;}
+  </style>
+</head>
+<body>
+
+  <h2>Pabrik Sandwich Kholid</h2>
+
+  <div class="kartu-menu">
+    <p>Sandwich Daging - Rp 25.000</p>
+    <button id="tombol-daging">Beli Daging</button>
+  </div>
+  
+  <div class="kartu-menu">
+    <p>Sandwich Ayam - Rp 20.000</p>
+    <button id="tombol-ayam">Beli Ayam</button>
+  </div>
+   
+  <div class="kartu-menu">
+    <p>Sandwich Telur - Rp 15.000</p>
+    <button id="tombol-telur">Beli Telur</button>
+  </div>
+  
+  
+  <div class="kartu-menu">
+    <p>Sandwich kadal - Rp 5.000</p>
+    <button id="tombol-kadal">Beli kadal</button>
+  </div>
+  
+    <hr>
+
+ 
+  <h3>Struk Belanja:</h3>
+  <div id="struk-pesanan">Belum ada pesanan...</div>
+  <h3 id="teks-total">Total: Rp 0</h3>
+  
+  <button id="tombol-bayar">Bayar Sekarang</button>
+
+  
+  <script src="pabrik.js">
+  </script>
+
+</body>
+</html>
