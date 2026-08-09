@@ -1,0 +1,11 @@
+body{
+    background-color: purple;
+    background-image: url(contoh.jpg);
+    background-repeat: no-repeat;
+    background-position: top right;
+/* background : white url(contoh.jpg) top center no repeat*/
+}
+
+/* selector digunakan untuk mengenali sebuah elemen html yang akan diberi style*/
+
+

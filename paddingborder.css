@@ -1,0 +1,17 @@
+div{
+  width: 600px;  
+  margin: 10 px auto;
+  box-sizing: border-box;
+}
+.satu{
+background-color: aqua;
+padding: 10px;
+border: 5px solid red;
+}
+
+.dua{
+background-color: blueviolet;
+padding:10px;
+border: 5px dashed blue;
+
+}

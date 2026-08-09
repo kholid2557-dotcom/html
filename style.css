@@ -1,0 +1,68 @@
+h1{
+    color:blue;
+    font-family:Arial, verdana, sans-serif;
+    font-size: 100px;
+    font-weight: 100;
+    font-variant: small-caps;
+    font-style: italic;
+}
+
+p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 50px;
+    line-height:40px
+}
+
+
+/* 
+*macam macam font
+font-family(jenis font)
+font-size(ukuran font px,%)
+font-weight(tebal font )
+font-variant(mengubah font menjadi small caps)
+font-style(cetak miring font  italic/oblique)
+line-height
+
+
+
+*shorthand/ singkatan
+body{font}
+
+*text styling
+
+
+
+
+
+
+*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
